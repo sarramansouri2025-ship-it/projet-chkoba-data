@@ -1,0 +1,501 @@
+Age,Gender,City,Plays_Per_Week,Average_Game_Hours,Play_Location,Plays_Online,Conflict_During_Game,Rage_Quit,Favorite_Card,Player_Type,Sleep_Affected,Stress_Level,7_Dinari_Conflict
+0.0,Male,Tunis,9,1.8,Maison,No,Yes,Yes,7 Bastoni,Calm Player,No,7.0,Yes
+44.0,Male,Tunis,6,4.3,Club,No,Yes,No,7 Dinari,Calm Player,Yes,6.0,Yes
+69.0,Male,Gafsa,7,4.4,Café,No,Yes,Yes,7 Dinari,Café Monster,Yes,7.0,Yes
+54.0,Female,Ariana,8,1.4,En ligne,No,No,No,Asso,7 Dinari Addict,Yes,4.0,Yes
+47.0,,Gabès,5,2.0,Maison,No,No,No,Asso,Strategic Killer,No,7.0,No
+66.0,,Gafsa,3,2.6,Rue,No,No,No,7 Bastoni,Calm Player,No,2.0,No
+48.0,Female,Ariana,4,5.3,Club,No,No,No,Settebello,7 Dinari Addict,Yes,9.0,Yes
+31.0,Male,Sfax,16,5.0,Rue,Yes,No,No,1 Coppe,Strategic Killer,Yes,9.0,No
+20.0,Male,Tunis,19,3.5,Rue,Yes,No,Yes,Settebello,Calm Player,Yes,6.0,Yes
+31.0,Male,Kairouan,7,1.0,En ligne,No,No,No,Re di Denari,Calm Player,No,2.0,Yes
+33.0,Male,,3,2.9,Rue,Yes,Yes,Yes,7 Bastoni,Calm Player,Yes,4.0,No
+,Male,Nabeul,14,4.3,Rue,No,Yes,No,Settebello,Calm Player,Yes,9.0,Yes
+21.0,Female,Sfax,20,0.9,Maison,No,No,No,7 Bastoni,Calm Player,No,2.0,No
+24.0,Male,Gabès,11,5.6,Café,Yes,Yes,Yes,7 Dinari,Calm Player,Yes,9.0,Yes
+55.0,Male,Ariana,10,5.6,Café,Yes,No,Yes,7 Dinari,Café Monster,No,4.0,Yes
+43.0,,Tunis,1,2.3,Maison,No,No,No,Asso,Strategic Killer,No,7.0,Yes
+43.0,Female,Tunis,10,2.5,Café,No,Yes,Yes,Asso,Calm Player,No,9.0,No
+42.0,Male,Sousse,11,4.8,En ligne,No,Yes,Yes,1 Coppe,Café Monster,Yes,2.0,No
+30.0,Female,Tunis,7,2.7,Club,Yes,No,No,Asso,Strategic Killer,No,9.0,No
+,Male,Bizerte,14,3.8,Rue,Yes,Yes,Yes,1 Coppe,Calm Player,Yes,1.0,No
+35.0,Male,Kairouan,11,2.7,Club,No,No,No,Asso,Café Monster,No,10.0,No
+,Male,Monastir,17,3.1,Maison,No,No,No,7 Dinari,Café Monster,No,5.0,Yes
+56.0,Female,Kairouan,16,2.7,Maison,No,Yes,Yes,7 Spade,Calm Player,No,4.0,No
+45.0,Male,Gabès,20,5.0,Rue,No,Yes,Yes,Settebello,Strategic Killer,Yes,4.0,No
+36.0,,Sousse,5,1.8,Maison,No,Yes,No,1 Coppe,Strategic Killer,No,1.0,No
+46.0,Male,Bizerte,10,4.6,En ligne,No,No,No,Re di Denari,Café Monster,No,1.0,No
+17.0,Male,Gafsa,19,4.1,Café,No,Yes,Yes,Settebello,Calm Player,No,4.0,No
+17.0,Male,Bizerte,8,4.1,Café,Yes,Yes,Yes,7 Bastoni,Café Monster,No,2.0,No
+26.0,Male,Sfax,19,0.6,Club,No,Yes,Yes,Re di Denari,Café Monster,Yes,10.0,No
+38.0,Male,Bizerte,3,3.3,Club,Yes,No,No,7 Dinari,Strategic Killer,No,8.0,Yes
+150.0,Male,Bizerte,8,5.1,Café,No,No,No,7 Spade,Strategic Killer,Yes,7.0,No
+33.0,Male,Ariana,7,1.0,En ligne,No,No,No,Asso,Strategic Killer,No,8.0,No
+49.0,Male,Kairouan,18,2.3,En ligne,No,Yes,No,1 Coppe,Calm Player,No,9.0,No
+69.0,Female,Nabeul,8,2.5,Club,Yes,No,No,1 Coppe,Calm Player,Yes,9.0,No
+44.0,Male,Sousse,2,1.9,En ligne,Yes,Yes,Yes,7 Dinari,Calm Player,Yes,3.0,Yes
+65.0,,Gabès,15,2.1,Rue,No,Yes,Yes,7 Bastoni,Calm Player,Yes,4.0,No
+34.0,Male,Monastir,10,4.4,En ligne,Yes,No,No,1 Coppe,Café Monster,Yes,9.0,No
+52.0,Male,Gabès,4,3.1,Club,No,No,No,7 Bastoni,Strategic Killer,No,,Yes
+53.0,Male,Nabeul,19,0.7,Maison,No,Yes,Yes,1 Coppe,Café Monster,No,7.0,No
+47.0,Male,Kairouan,18,0.7,Café,No,Yes,Yes,Re di Denari,Calm Player,No,9.0,No
+51.0,Female,Nabeul,15,5.3,En ligne,Yes,No,No,Asso,Café Monster,Yes,1.0,No
+61.0,Male,Ariana,9,2.8,En ligne,No,Yes,Yes,Settebello,Strategic Killer,Yes,10.0,No
+34.0,Male,Gafsa,19,6.0,En ligne,Yes,Yes,Yes,1 Coppe,Strategic Killer,Yes,6.0,No
+67.0,Male,Kairouan,21,5.9,En ligne,Yes,No,No,7 Spade,Calm Player,Yes,8.0,Yes
+32.0,Male,Gafsa,13,4.1,Club,No,Yes,No,Asso,Strategic Killer,Yes,1.0,Yes
+61.0,Male,Gabès,6,4.3,Café,Yes,No,Yes,1 Coppe,7 Dinari Addict,Yes,3.0,No
+150.0,Male,Gafsa,5,1.8,Club,No,No,Yes,7 Spade,Strategic Killer,No,9.0,No
+40.0,Male,Sfax,8,2.6,Club,No,No,No,7 Dinari,Strategic Killer,No,99.0,Yes
+67.0,Male,Monastir,21,1.5,Club,No,Yes,Yes,Asso,Café Monster,No,2.0,Yes
+27.0,Female,Sousse,18,5.3,Club,No,Yes,No,1 Coppe,Strategic Killer,Yes,5.0,No
+41.0,Male,Sfax,13,0.6,Rue,Yes,Yes,Yes,Asso,7 Dinari Addict,No,15.0,No
+60.0,Male,Kairouan,4,1.3,Café,No,No,Yes,7 Dinari,Café Monster,No,3.0,Yes
+150.0,Male,Gabès,20,2.7,Club,Yes,Yes,No,Settebello,7 Dinari Addict,Yes,6.0,No
+54.0,Male,Tunis,11,1.8,Maison,No,No,No,7 Bastoni,Café Monster,Yes,6.0,No
+23.0,Male,Sousse,1,2.5,Maison,No,No,Yes,Settebello,7 Dinari Addict,Yes,3.0,No
+55.0,Male,Ariana,10,3.0,Café,Yes,No,No,Re di Denari,Calm Player,No,8.0,Yes
+40.0,Male,Gabès,17,3.8,Café,No,No,No,Re di Denari,Strategic Killer,Yes,7.0,No
+59.0,Male,Sfax,3,5.1,Café,No,Yes,Yes,1 Coppe,Café Monster,Yes,10.0,No
+34.0,Male,Bizerte,4,3.7,Maison,Yes,No,No,Settebello,Calm Player,Yes,9.0,No
+-5.0,Male,Gafsa,9,0.7,Club,No,No,No,1 Coppe,Calm Player,Yes,3.0,No
+36.0,Male,Tunis,5,1.4,Rue,Yes,No,Yes,1 Coppe,Strategic Killer,No,7.0,No
+53.0,Male,Ariana,10,0.7,En ligne,No,Yes,No,Settebello,Café Monster,No,5.0,No
+,Male,Sfax,13,5.2,Café,No,Yes,Yes,7 Bastoni,Strategic Killer,Yes,7.0,No
+-5.0,Male,Sfax,8,2.9,En ligne,No,Yes,No,Asso,7 Dinari Addict,Yes,6.0,No
+25.0,Female,Sfax,5,1.9,Maison,No,Yes,Yes,Asso,Calm Player,Yes,8.0,No
+150.0,Male,Sousse,15,0.9,En ligne,No,Yes,Yes,1 Coppe,Calm Player,No,8.0,No
+45.0,Male,Gabès,19,4.1,Club,No,Yes,Yes,Re di Denari,Calm Player,Yes,6.0,Yes
+39.0,Male,Kairouan,14,4.8,Rue,Yes,Yes,Yes,7 Dinari,7 Dinari Addict,No,7.0,Yes
+38.0,Male,Kairouan,5,3.8,Café,No,No,No,Asso,7 Dinari Addict,Yes,9.0,Yes
+47.0,Female,Monastir,5,1.4,Club,Yes,No,Yes,Asso,7 Dinari Addict,No,3.0,No
+39.0,Female,Gabès,20,2.1,En ligne,Yes,Yes,No,7 Spade,Café Monster,No,10.0,No
+24.0,Male,Tunis,21,3.1,Club,No,Yes,Yes,7 Bastoni,Calm Player,No,2.0,No
+38.0,Male,Kairouan,2,2.7,Club,Yes,No,Yes,1 Coppe,Café Monster,Yes,6.0,Yes
+,Male,Gabès,20,0.5,Café,Yes,Yes,Yes,Asso,Strategic Killer,Yes,5.0,No
+-5.0,Male,Ariana,19,1.8,Maison,No,Yes,Yes,Settebello,,Yes,2.0,No
+66.0,Male,Bizerte,8,4.5,Café,No,No,No,Settebello,Calm Player,Yes,6.0,No
+0.0,Male,Nabeul,7,0.7,Maison,Yes,No,No,7 Bastoni,Strategic Killer,No,,No
+43.0,Male,Gabès,13,2.4,Maison,No,Yes,No,7 Spade,Calm Player,No,7.0,Yes
+44.0,Male,Sousse,15,2.4,Café,No,Yes,No,1 Coppe,Calm Player,Yes,,No
+24.0,Male,Monastir,21,2.5,En ligne,No,Yes,Yes,1 Coppe,7 Dinari Addict,No,2.0,No
+40.0,Male,Nabeul,9,4.4,Maison,No,No,No,Settebello,Calm Player,Yes,8.0,No
+150.0,Male,Nabeul,6,4.4,Maison,No,No,No,7 Dinari,Café Monster,Yes,4.0,Yes
+61.0,Male,Ariana,14,4.7,Rue,Yes,No,Yes,Re di Denari,Strategic Killer,Yes,6.0,No
+19.0,Male,Ariana,5,2.2,Maison,No,No,No,1 Coppe,7 Dinari Addict,Yes,5.0,No
+53.0,Female,Sousse,20,4.5,Rue,No,Yes,Yes,7 Spade,Calm Player,No,10.0,No
+35.0,Male,Monastir,13,2.1,Café,No,No,No,Re di Denari,Strategic Killer,Yes,6.0,No
+51.0,Male,Bizerte,8,3.1,Club,No,Yes,Yes,1 Coppe,Strategic Killer,No,7.0,No
+999.0,Male,,10,3.2,Café,No,No,No,Settebello,Café Monster,No,6.0,Yes
+24.0,Male,Bizerte,13,2.5,En ligne,Yes,Yes,No,7 Dinari,Strategic Killer,No,8.0,Yes
+37.0,Male,Sousse,7,3.8,En ligne,No,Yes,No,Asso,7 Dinari Addict,Yes,9.0,No
+69.0,Male,,11,3.3,Rue,No,Yes,Yes,Re di Denari,Calm Player,No,6.0,Yes
+57.0,Female,Tunis,19,3.1,Rue,No,Yes,Yes,Re di Denari,Café Monster,No,4.0,Yes
+48.0,Male,Tunis,5,3.4,Rue,No,No,No,7 Bastoni,Strategic Killer,No,3.0,No
+55.0,Male,Monastir,8,2.0,Club,Yes,No,No,Asso,Café Monster,No,8.0,No
+41.0,Male,Sousse,10,0.7,Café,No,No,No,Asso,Strategic Killer,Yes,4.0,No
+49.0,Female,Monastir,2,1.1,Club,No,No,Yes,Asso,Café Monster,Yes,9.0,No
+57.0,Male,Sfax,21,3.7,Rue,No,Yes,Yes,Settebello,Strategic Killer,Yes,3.0,Yes
+16.0,Male,Gafsa,20,1.1,Club,No,Yes,Yes,7 Bastoni,,Yes,9.0,No
+37.0,Male,Gafsa,7,1.5,En ligne,No,No,No,7 Dinari,Strategic Killer,No,99.0,No
+62.0,Male,Nabeul,21,2.5,Maison,Yes,Yes,Yes,Settebello,Strategic Killer,No,9.0,No
+,Male,Kairouan,18,5.5,Rue,No,Yes,Yes,Asso,Calm Player,Yes,9.0,No
+,Male,Sfax,7,4.4,En ligne,Yes,No,No,7 Spade,Calm Player,Yes,9.0,No
+63.0,Female,Gafsa,3,0.7,Club,No,Yes,Yes,7 Dinari,Calm Player,No,1.0,Yes
+44.0,Male,Kairouan,3,4.3,Rue,Yes,No,No,7 Dinari,Café Monster,Yes,-1.0,Yes
+40.0,Female,Monastir,15,2.4,Club,Yes,Yes,Yes,7 Dinari,Calm Player,No,,Yes
+19.0,Female,Tunis,13,2.9,Rue,Yes,Yes,Yes,Settebello,7 Dinari Addict,Yes,10.0,No
+42.0,Male,Nabeul,2,3.6,Rue,No,Yes,Yes,Re di Denari,Strategic Killer,No,7.0,No
+70.0,Female,Gabès,2,3.6,En ligne,No,No,No,Re di Denari,Café Monster,No,2.0,No
+20.0,Female,Gafsa,18,1.7,Maison,No,Yes,Yes,Settebello,Café Monster,No,2.0,No
+,,Nabeul,9,2.5,En ligne,No,Yes,Yes,Asso,Strategic Killer,No,4.0,No
+62.0,Male,Nabeul,5,1.6,Maison,No,No,No,Re di Denari,7 Dinari Addict,No,8.0,No
+,Male,Ariana,2,5.1,Café,No,Yes,Yes,Re di Denari,Café Monster,Yes,4.0,Yes
+46.0,Male,Tunis,1,3.4,En ligne,Yes,Yes,Yes,1 Coppe,7 Dinari Addict,Yes,9.0,No
+68.0,,Nabeul,13,0.9,En ligne,No,Yes,Yes,Settebello,7 Dinari Addict,No,,Yes
+43.0,Male,Gafsa,4,5.4,Café,Yes,Yes,Yes,Asso,Strategic Killer,Yes,0.0,Yes
+20.0,Male,Sousse,19,1.8,En ligne,No,Yes,No,7 Spade,Calm Player,No,6.0,Yes
+36.0,Male,Nabeul,15,3.2,Club,No,Yes,Yes,Asso,Strategic Killer,Yes,10.0,No
+36.0,Male,Sfax,3,0.5,Club,No,No,No,7 Dinari,Café Monster,Yes,3.0,Yes
+40.0,Male,Nabeul,14,2.6,Café,No,Yes,Yes,Settebello,Café Monster,No,,No
+20.0,Male,Nabeul,8,4.5,En ligne,No,No,No,Re di Denari,Calm Player,Yes,7.0,No
+54.0,Female,Nabeul,11,3.8,Maison,No,Yes,Yes,1 Coppe,7 Dinari Addict,Yes,8.0,No
+27.0,Male,Gabès,7,2.9,Club,No,Yes,Yes,7 Spade,Strategic Killer,No,8.0,No
+46.0,Male,Ariana,17,5.6,En ligne,No,No,Yes,7 Dinari,Café Monster,Yes,6.0,Yes
+,Male,Monastir,17,4.6,Rue,No,Yes,No,Re di Denari,Strategic Killer,Yes,10.0,No
+,Male,Nabeul,11,3.0,Maison,No,Yes,Yes,Re di Denari,Strategic Killer,No,2.0,No
+0.0,Female,Ariana,6,2.3,En ligne,No,Yes,Yes,Asso,Café Monster,Yes,,No
+66.0,Male,Gafsa,4,4.9,Rue,Yes,No,No,Settebello,Strategic Killer,No,8.0,No
+61.0,Male,Gafsa,19,1.0,Maison,No,No,Yes,Settebello,7 Dinari Addict,No,3.0,No
+27.0,Female,Gabès,10,1.3,Club,No,No,Yes,7 Spade,7 Dinari Addict,Yes,8.0,No
+44.0,Male,Sousse,3,3.6,Maison,No,Yes,No,Settebello,Strategic Killer,Yes,8.0,Yes
+44.0,Female,Kairouan,4,4.5,Maison,No,Yes,Yes,1 Coppe,Calm Player,Yes,2.0,No
+66.0,Female,Monastir,2,3.6,Rue,No,No,No,1 Coppe,7 Dinari Addict,No,,Yes
+24.0,Female,Sousse,11,5.1,En ligne,No,No,No,Asso,Strategic Killer,Yes,2.0,Yes
+65.0,Male,Gabès,21,4.2,Club,Yes,Yes,No,7 Spade,Café Monster,Yes,6.0,No
+22.0,Male,Tunis,4,5.6,Maison,No,No,Yes,Re di Denari,Café Monster,Yes,3.0,No
+26.0,Male,Kairouan,21,2.2,Maison,No,Yes,Yes,7 Dinari,Café Monster,No,15.0,No
+-5.0,Female,Kairouan,3,4.5,Café,Yes,No,No,1 Coppe,Café Monster,Yes,3.0,No
+55.0,Male,Monastir,3,5.4,Maison,Yes,No,No,1 Coppe,Strategic Killer,Yes,3.0,No
+70.0,Male,Monastir,17,3.8,Maison,No,Yes,Yes,7 Spade,Café Monster,Yes,2.0,No
+69.0,Male,Bizerte,18,4.3,En ligne,Yes,Yes,No,7 Dinari,Calm Player,Yes,7.0,Yes
+-5.0,Male,Nabeul,3,3.3,Maison,Yes,No,No,Re di Denari,Calm Player,No,7.0,No
+27.0,Male,Tunis,5,4.4,Maison,No,No,No,Settebello,7 Dinari Addict,No,2.0,Yes
+,Male,Tunis,16,5.2,Maison,No,Yes,Yes,Asso,Calm Player,No,15.0,Yes
+51.0,Male,Monastir,11,1.9,Club,No,Yes,Yes,7 Dinari,Calm Player,Yes,4.0,Yes
+51.0,Male,,12,1.6,Rue,No,Yes,No,7 Bastoni,Strategic Killer,Yes,15.0,No
+64.0,Male,Nabeul,4,1.6,Maison,No,No,Yes,Settebello,7 Dinari Addict,Yes,1.0,No
+24.0,Male,Sfax,19,3.6,En ligne,No,Yes,No,7 Spade,7 Dinari Addict,Yes,7.0,No
+26.0,Male,Gabès,11,2.7,Rue,No,Yes,No,Re di Denari,7 Dinari Addict,Yes,2.0,No
+61.0,Female,Bizerte,13,3.3,Club,No,Yes,No,7 Spade,Strategic Killer,No,9.0,No
+28.0,Male,,21,5.7,Café,No,Yes,Yes,7 Dinari,Calm Player,Yes,4.0,Yes
+26.0,Male,Kairouan,16,0.7,En ligne,Yes,Yes,Yes,1 Coppe,7 Dinari Addict,No,3.0,Yes
+40.0,Female,Kairouan,7,4.0,Rue,Yes,No,Yes,Re di Denari,7 Dinari Addict,Yes,8.0,No
+65.0,Male,Tunis,16,3.4,Rue,Yes,Yes,No,1 Coppe,Calm Player,Yes,10.0,No
+53.0,Male,Bizerte,19,3.6,Rue,Yes,Yes,Yes,Re di Denari,7 Dinari Addict,Yes,,Yes
+61.0,Female,Bizerte,2,0.6,Rue,No,Yes,Yes,7 Spade,7 Dinari Addict,Yes,6.0,No
+,Male,Sousse,18,4.3,Rue,No,No,No,Re di Denari,7 Dinari Addict,Yes,5.0,No
+27.0,,Gafsa,8,4.0,Café,No,Yes,Yes,Settebello,7 Dinari Addict,Yes,3.0,Yes
+38.0,Male,Sfax,1,0.8,En ligne,No,No,No,Re di Denari,Strategic Killer,No,6.0,No
+70.0,Male,Nabeul,1,2.3,Café,Yes,No,No,Re di Denari,Café Monster,No,2.0,Yes
+999.0,Female,Tunis,4,2.3,Maison,No,No,No,Asso,7 Dinari Addict,No,4.0,Yes
+28.0,Male,Tunis,7,1.4,Club,Yes,No,Yes,1 Coppe,Strategic Killer,No,8.0,No
+45.0,Male,Monastir,9,3.6,Maison,No,No,Yes,7 Dinari,7 Dinari Addict,Yes,7.0,Yes
+46.0,Female,Gabès,10,0.9,Café,No,No,No,7 Dinari,Strategic Killer,Yes,3.0,Yes
+69.0,Male,Bizerte,3,1.0,Rue,No,No,No,7 Spade,7 Dinari Addict,No,8.0,Yes
+150.0,Male,Sfax,19,4.8,Club,No,Yes,Yes,1 Coppe,Strategic Killer,Yes,10.0,No
+60.0,Female,Tunis,16,5.6,Club,Yes,Yes,Yes,1 Coppe,7 Dinari Addict,Yes,2.0,No
+28.0,Male,Monastir,14,4.6,Rue,No,Yes,Yes,Settebello,Calm Player,Yes,,No
+31.0,Male,Gabès,2,5.5,Maison,No,No,No,7 Bastoni,Strategic Killer,Yes,2.0,Yes
+69.0,Male,Sfax,10,0.7,Café,Yes,No,No,7 Spade,Café Monster,No,-1.0,No
+,Male,Gafsa,10,4.4,Club,No,No,No,Re di Denari,7 Dinari Addict,No,9.0,No
+34.0,Male,Sfax,16,0.9,Club,No,Yes,No,Settebello,Café Monster,No,4.0,Yes
+34.0,Male,Kairouan,13,2.6,Café,No,Yes,Yes,Settebello,7 Dinari Addict,No,4.0,No
+22.0,Male,Sousse,9,4.5,Rue,Yes,No,No,Asso,Calm Player,Yes,5.0,No
+53.0,Male,Gabès,7,3.3,En ligne,No,No,No,7 Dinari,Café Monster,Yes,4.0,Yes
+37.0,,Bizerte,21,0.8,En ligne,No,Yes,Yes,Settebello,Strategic Killer,Yes,3.0,No
+16.0,Male,Ariana,7,0.6,Café,No,No,No,Settebello,7 Dinari Addict,No,3.0,Yes
+0.0,Male,Kairouan,5,2.4,En ligne,No,Yes,No,7 Dinari,Café Monster,Yes,3.0,Yes
+55.0,Male,Gafsa,2,4.1,Café,Yes,No,Yes,Re di Denari,Strategic Killer,Yes,9.0,No
+33.0,Female,Kairouan,4,3.3,Rue,Yes,No,Yes,7 Spade,Calm Player,No,4.0,No
+29.0,Male,Bizerte,8,0.5,Café,Yes,No,No,Settebello,Calm Player,No,2.0,Yes
+18.0,Male,Bizerte,11,2.8,Café,Yes,Yes,Yes,7 Dinari,Café Monster,No,3.0,Yes
+41.0,Male,Nabeul,13,4.3,En ligne,No,Yes,Yes,7 Dinari,Café Monster,Yes,1.0,Yes
+65.0,Male,Gafsa,1,5.2,Maison,No,No,Yes,Re di Denari,Strategic Killer,No,6.0,Yes
+37.0,Male,Kairouan,8,3.2,En ligne,Yes,No,Yes,7 Dinari,Café Monster,No,8.0,Yes
+57.0,Male,,8,0.9,En ligne,No,No,Yes,7 Spade,Strategic Killer,No,99.0,Yes
+54.0,Male,,18,1.6,En ligne,No,Yes,No,7 Spade,Strategic Killer,No,9.0,No
+56.0,Male,Ariana,17,2.6,Café,Yes,Yes,Yes,7 Spade,Strategic Killer,Yes,5.0,No
+42.0,Male,Gafsa,4,4.7,En ligne,No,No,No,Re di Denari,Calm Player,Yes,1.0,No
+24.0,Male,Kairouan,20,3.8,Club,No,Yes,Yes,7 Bastoni,Café Monster,No,5.0,No
+36.0,Female,Monastir,7,3.9,Club,No,No,No,Asso,Café Monster,Yes,6.0,Yes
+,Male,Kairouan,1,3.4,Café,No,Yes,Yes,Settebello,7 Dinari Addict,Yes,5.0,No
+150.0,Female,Ariana,13,1.8,Club,No,Yes,Yes,Re di Denari,Strategic Killer,No,6.0,Yes
+61.0,Male,Gafsa,18,4.6,Maison,No,Yes,No,Asso,Calm Player,Yes,9.0,Yes
+61.0,Female,Tunis,5,5.6,Rue,Yes,No,No,Re di Denari,7 Dinari Addict,No,6.0,No
+29.0,,Bizerte,12,2.1,Rue,No,Yes,Yes,7 Spade,Calm Player,Yes,6.0,No
+66.0,Male,Kairouan,9,3.5,Club,Yes,No,No,7 Bastoni,Strategic Killer,No,1.0,No
+16.0,Male,Monastir,21,4.8,En ligne,Yes,No,No,Asso,Calm Player,Yes,,Yes
+30.0,Male,Kairouan,13,3.0,En ligne,No,Yes,Yes,7 Bastoni,Calm Player,No,10.0,Yes
+35.0,Male,Nabeul,15,2.6,Café,No,Yes,No,7 Spade,7 Dinari Addict,No,3.0,No
+51.0,Female,Sfax,2,0.5,Rue,No,No,Yes,1 Coppe,Café Monster,No,6.0,No
+27.0,Male,Ariana,15,4.0,Café,No,Yes,No,Asso,Strategic Killer,Yes,,No
+58.0,Male,Gafsa,5,3.6,Club,No,No,No,7 Dinari,7 Dinari Addict,Yes,7.0,Yes
+22.0,,Gafsa,3,5.1,Maison,No,Yes,Yes,Asso,Calm Player,Yes,9.0,Yes
+50.0,Male,Sousse,12,2.7,Rue,No,Yes,Yes,Re di Denari,7 Dinari Addict,No,1.0,No
+52.0,Female,Gabès,12,0.7,En ligne,Yes,No,No,7 Dinari,Café Monster,No,15.0,Yes
+63.0,Male,Gafsa,18,3.6,En ligne,No,Yes,Yes,7 Spade,Calm Player,Yes,7.0,No
+24.0,Male,Sousse,8,0.9,Club,Yes,Yes,No,7 Bastoni,Calm Player,No,4.0,No
+17.0,Female,Tunis,5,3.7,Maison,Yes,No,Yes,7 Bastoni,Café Monster,No,15.0,No
+46.0,Female,Monastir,14,3.8,Rue,Yes,Yes,Yes,Settebello,7 Dinari Addict,Yes,10.0,Yes
+25.0,Male,,16,5.5,Rue,Yes,Yes,Yes,7 Spade,Calm Player,No,3.0,Yes
+30.0,Male,,12,3.7,Rue,Yes,Yes,No,7 Spade,Calm Player,No,7.0,No
+60.0,Male,Kairouan,12,1.1,En ligne,No,Yes,No,7 Bastoni,7 Dinari Addict,No,5.0,No
+35.0,Male,Kairouan,5,5.2,Café,No,Yes,Yes,Asso,Café Monster,No,,No
+68.0,Female,Gabès,20,2.9,Café,No,Yes,Yes,Asso,Strategic Killer,No,10.0,No
+58.0,Male,Monastir,2,4.8,Rue,No,No,No,7 Bastoni,Café Monster,Yes,6.0,No
+28.0,Male,Sfax,3,3.5,Rue,No,No,No,7 Spade,7 Dinari Addict,Yes,0.0,No
+23.0,Male,Ariana,19,1.9,En ligne,No,Yes,Yes,7 Spade,7 Dinari Addict,No,8.0,Yes
+42.0,Male,Ariana,18,0.6,Club,Yes,No,No,7 Dinari,Café Monster,No,6.0,Yes
+63.0,Female,Nabeul,7,1.8,Maison,No,No,No,7 Spade,Calm Player,Yes,,No
+52.0,Male,Gabès,6,5.9,Rue,No,No,No,7 Spade,Café Monster,No,8.0,Yes
+60.0,Male,Tunis,7,2.6,Café,No,No,No,Settebello,7 Dinari Addict,Yes,5.0,No
+41.0,Male,,6,3.6,Rue,No,Yes,Yes,Asso,7 Dinari Addict,Yes,9.0,No
+24.0,Male,Gabès,10,1.9,Rue,Yes,No,Yes,Asso,Café Monster,Yes,4.0,No
+32.0,Male,Tunis,14,1.2,Rue,Yes,Yes,Yes,7 Bastoni,Café Monster,No,6.0,No
+25.0,Female,Bizerte,14,4.0,Rue,No,Yes,No,1 Coppe,Café Monster,Yes,5.0,No
+999.0,Male,Sousse,6,5.2,Maison,No,Yes,Yes,Asso,Calm Player,No,99.0,Yes
+21.0,Male,Nabeul,8,1.9,Club,No,No,No,Settebello,Café Monster,Yes,1.0,No
+60.0,Female,,20,3.0,Rue,No,Yes,Yes,1 Coppe,7 Dinari Addict,No,9.0,No
+70.0,Female,Bizerte,10,3.1,Café,No,No,No,1 Coppe,Calm Player,No,5.0,No
+57.0,Male,Kairouan,8,1.9,En ligne,No,Yes,Yes,7 Spade,7 Dinari Addict,No,9.0,No
+,Male,Monastir,11,0.6,Café,No,Yes,No,Asso,Strategic Killer,No,1.0,No
+60.0,Male,Bizerte,3,5.1,Maison,Yes,No,No,7 Dinari,,No,7.0,Yes
+45.0,Male,Ariana,7,3.1,Club,No,Yes,Yes,7 Dinari,Calm Player,No,8.0,Yes
+26.0,Male,Gafsa,4,2.7,Maison,Yes,Yes,Yes,Asso,Strategic Killer,No,10.0,No
+56.0,Male,Tunis,12,4.0,Rue,Yes,Yes,No,7 Spade,Strategic Killer,Yes,1.0,No
+28.0,Female,Ariana,12,2.3,En ligne,No,Yes,Yes,7 Spade,Café Monster,Yes,9.0,No
+17.0,Male,Gafsa,8,2.3,Café,No,No,No,Settebello,Strategic Killer,No,3.0,No
+18.0,Female,Sfax,16,1.6,Café,No,Yes,No,7 Bastoni,7 Dinari Addict,Yes,6.0,No
+67.0,Male,Bizerte,18,4.6,En ligne,No,Yes,No,7 Bastoni,Calm Player,Yes,5.0,Yes
+31.0,Female,Ariana,18,2.8,Café,No,Yes,Yes,Asso,Strategic Killer,Yes,3.0,No
+,Male,Bizerte,14,4.7,En ligne,No,Yes,No,Re di Denari,7 Dinari Addict,Yes,15.0,No
+35.0,Female,Monastir,11,0.6,Club,No,Yes,Yes,7 Bastoni,Café Monster,Yes,1.0,No
+41.0,Female,Sfax,11,4.9,Maison,No,Yes,Yes,7 Bastoni,Calm Player,Yes,,Yes
+42.0,Male,Monastir,21,5.2,Café,No,Yes,No,7 Bastoni,Calm Player,Yes,10.0,No
+52.0,Male,Monastir,14,2.1,En ligne,Yes,Yes,Yes,Asso,Calm Player,No,7.0,No
+57.0,Female,Ariana,20,6.0,Rue,Yes,No,No,1 Coppe,Calm Player,No,,No
+67.0,,Gafsa,5,2.9,Maison,Yes,No,No,Settebello,Calm Player,Yes,1.0,No
+44.0,Male,Tunis,11,1.6,Rue,Yes,No,No,7 Bastoni,Strategic Killer,No,3.0,Yes
+33.0,Male,Gabès,21,5.7,Café,No,Yes,Yes,Asso,7 Dinari Addict,Yes,1.0,No
+54.0,Male,Sousse,7,3.3,En ligne,No,No,Yes,7 Dinari,Café Monster,No,5.0,Yes
+48.0,Male,Tunis,21,1.9,En ligne,Yes,Yes,Yes,Settebello,Café Monster,No,7.0,No
+25.0,Male,Nabeul,20,2.3,Rue,Yes,Yes,Yes,Asso,Café Monster,Yes,5.0,No
+50.0,Male,Sousse,11,5.1,Maison,No,No,No,Re di Denari,7 Dinari Addict,Yes,5.0,No
+30.0,Female,Monastir,1,2.5,En ligne,Yes,No,No,Asso,7 Dinari Addict,Yes,7.0,No
+30.0,Female,Monastir,3,1.5,En ligne,No,No,No,7 Spade,Strategic Killer,Yes,7.0,No
+50.0,Male,Ariana,4,3.0,Café,Yes,No,No,Asso,Calm Player,No,7.0,Yes
+19.0,Female,Gabès,21,3.0,Rue,Yes,No,No,Re di Denari,Strategic Killer,No,8.0,Yes
+61.0,Female,Sfax,3,1.1,En ligne,No,No,Yes,7 Bastoni,Strategic Killer,No,9.0,No
+25.0,Female,Tunis,14,2.2,En ligne,No,Yes,No,Settebello,Calm Player,No,,Yes
+,Male,Kairouan,15,0.9,Rue,Yes,No,No,7 Bastoni,Café Monster,Yes,3.0,No
+19.0,Male,Kairouan,6,1.4,Club,No,No,No,Re di Denari,7 Dinari Addict,Yes,2.0,No
+23.0,Male,Bizerte,17,2.8,Maison,No,Yes,Yes,Re di Denari,7 Dinari Addict,No,10.0,No
+47.0,,Sousse,20,1.8,Club,Yes,Yes,Yes,7 Spade,Calm Player,No,4.0,No
+66.0,Male,Nabeul,10,3.3,Club,Yes,Yes,Yes,1 Coppe,,No,10.0,Yes
+,Male,Sousse,21,3.0,Rue,No,Yes,Yes,Asso,Calm Player,No,5.0,No
+25.0,Male,Tunis,11,5.9,Rue,Yes,Yes,Yes,7 Spade,7 Dinari Addict,Yes,6.0,Yes
+27.0,Male,Bizerte,2,4.8,Café,No,No,Yes,7 Spade,Strategic Killer,Yes,3.0,No
+49.0,Female,Monastir,2,3.0,Rue,Yes,Yes,Yes,Asso,Calm Player,No,,Yes
+28.0,Female,Nabeul,9,3.4,En ligne,No,Yes,No,1 Coppe,Calm Player,Yes,10.0,Yes
+20.0,Male,Gafsa,11,3.5,Café,Yes,No,Yes,7 Dinari,Strategic Killer,Yes,2.0,Yes
+68.0,Female,Ariana,3,5.9,En ligne,No,Yes,No,7 Dinari,Strategic Killer,Yes,8.0,Yes
+37.0,Male,Gabès,16,0.7,En ligne,Yes,Yes,Yes,Settebello,7 Dinari Addict,No,10.0,No
+45.0,Male,Gafsa,14,1.8,Maison,No,No,No,7 Dinari,7 Dinari Addict,Yes,10.0,Yes
+61.0,Male,Sfax,19,3.8,Club,No,No,No,1 Coppe,Strategic Killer,Yes,10.0,No
+67.0,Male,Sousse,5,3.0,Club,No,No,No,Settebello,Café Monster,No,6.0,No
+21.0,Male,Gafsa,17,2.7,Maison,No,No,Yes,7 Dinari,7 Dinari Addict,Yes,5.0,Yes
+58.0,Female,Gabès,5,1.5,En ligne,No,No,No,1 Coppe,Café Monster,Yes,1.0,Yes
+,Male,Gabès,20,5.6,Rue,Yes,Yes,Yes,7 Spade,Strategic Killer,Yes,4.0,No
+52.0,Male,Tunis,2,3.6,Club,Yes,No,No,Asso,Calm Player,No,9.0,No
+20.0,Male,Gafsa,2,5.5,Rue,Yes,No,No,7 Bastoni,Strategic Killer,Yes,6.0,No
+66.0,Male,,21,3.1,Maison,No,No,Yes,1 Coppe,Strategic Killer,Yes,3.0,Yes
+27.0,Female,Gabès,12,4.9,Club,No,Yes,Yes,7 Spade,Calm Player,Yes,2.0,No
+62.0,Female,Monastir,19,4.5,Club,Yes,Yes,Yes,7 Dinari,Calm Player,No,8.0,Yes
+43.0,Male,Nabeul,15,2.6,Club,No,Yes,No,7 Spade,Strategic Killer,No,5.0,No
+59.0,,Ariana,11,4.2,Maison,No,Yes,Yes,7 Spade,Calm Player,Yes,9.0,Yes
+54.0,Female,Gafsa,21,1.2,Café,Yes,Yes,No,7 Dinari,Café Monster,No,5.0,Yes
+36.0,Male,Sousse,3,2.0,Café,No,No,No,7 Dinari,7 Dinari Addict,No,3.0,Yes
+,Male,Gabès,9,1.1,Café,Yes,No,No,7 Spade,Strategic Killer,Yes,99.0,No
+48.0,Male,Gabès,14,2.7,Café,No,No,No,7 Dinari,7 Dinari Addict,No,5.0,Yes
+65.0,Male,Monastir,6,3.5,En ligne,No,Yes,No,7 Dinari,7 Dinari Addict,No,-1.0,Yes
+50.0,Male,Gabès,18,5.8,En ligne,Yes,Yes,Yes,Re di Denari,Calm Player,No,9.0,No
+,Male,Gabès,20,0.8,Maison,Yes,Yes,Yes,7 Spade,Calm Player,No,10.0,No
+28.0,Male,Bizerte,13,2.3,Rue,No,Yes,Yes,7 Bastoni,Café Monster,No,2.0,Yes
+24.0,Male,Gafsa,13,4.8,Café,No,Yes,Yes,Asso,,Yes,8.0,No
+27.0,Male,Gafsa,3,3.9,Club,No,No,Yes,7 Bastoni,Café Monster,No,2.0,No
+,,Gabès,16,1.5,Café,Yes,Yes,No,1 Coppe,7 Dinari Addict,No,8.0,Yes
+31.0,Male,Gafsa,19,2.3,Maison,No,Yes,Yes,1 Coppe,Café Monster,Yes,4.0,No
+55.0,Male,Sousse,13,2.6,En ligne,No,No,No,Settebello,7 Dinari Addict,Yes,1.0,Yes
+26.0,Female,Gafsa,18,5.2,Café,No,Yes,Yes,Settebello,Strategic Killer,Yes,5.0,Yes
+25.0,Male,Kairouan,2,0.7,En ligne,No,No,Yes,Re di Denari,Strategic Killer,No,2.0,No
+31.0,Male,Tunis,16,4.2,Maison,No,Yes,Yes,7 Bastoni,Calm Player,Yes,8.0,No
+,Male,Bizerte,17,0.7,En ligne,No,Yes,Yes,7 Bastoni,Café Monster,No,2.0,No
+55.0,Male,Bizerte,12,1.5,Rue,No,No,No,Settebello,7 Dinari Addict,Yes,9.0,Yes
+36.0,Male,Nabeul,17,4.2,Club,Yes,No,No,Re di Denari,Calm Player,Yes,9.0,No
+45.0,Male,Sfax,13,5.4,Club,Yes,No,Yes,Asso,Café Monster,Yes,4.0,Yes
+34.0,Female,Sfax,1,5.3,Maison,No,No,No,Re di Denari,7 Dinari Addict,Yes,6.0,No
+26.0,Male,Monastir,16,2.5,Club,Yes,No,No,Settebello,Café Monster,No,9.0,No
+36.0,,Gabès,9,2.5,Maison,No,No,Yes,Asso,7 Dinari Addict,No,3.0,No
+45.0,Male,Sousse,1,5.8,Rue,No,No,No,Re di Denari,7 Dinari Addict,Yes,10.0,No
+59.0,Male,Nabeul,1,2.7,Maison,No,No,Yes,1 Coppe,Calm Player,No,4.0,No
+,Male,Monastir,16,2.2,Rue,No,Yes,Yes,1 Coppe,Strategic Killer,Yes,7.0,No
+44.0,Male,Gabès,10,1.4,En ligne,No,No,No,7 Spade,Calm Player,Yes,,No
+42.0,Male,Kairouan,6,3.6,Rue,Yes,Yes,No,1 Coppe,Strategic Killer,No,10.0,No
+150.0,Male,Sfax,21,4.2,Club,No,No,No,7 Dinari,Calm Player,Yes,8.0,Yes
+23.0,Male,Ariana,19,0.6,Club,Yes,Yes,No,Asso,Café Monster,No,3.0,Yes
+48.0,Female,Sousse,4,3.8,Maison,No,No,No,7 Spade,7 Dinari Addict,No,6.0,Yes
+26.0,Male,Monastir,5,3.3,Maison,No,No,Yes,Re di Denari,Strategic Killer,Yes,2.0,No
+64.0,Male,Sousse,10,0.7,Café,Yes,Yes,Yes,Settebello,Café Monster,No,3.0,No
+18.0,Female,Sfax,2,4.9,Rue,No,Yes,Yes,1 Coppe,Calm Player,No,1.0,Yes
+70.0,,Gafsa,12,2.4,Rue,No,Yes,Yes,7 Dinari,Calm Player,No,1.0,Yes
+48.0,Male,Bizerte,19,1.5,Café,Yes,Yes,Yes,Re di Denari,Café Monster,No,4.0,No
+51.0,Male,Sfax,11,3.2,En ligne,No,Yes,Yes,Asso,Strategic Killer,Yes,,No
+27.0,Male,Gabès,4,2.7,Rue,No,No,Yes,7 Dinari,Café Monster,No,7.0,Yes
+70.0,Male,Sfax,8,5.1,En ligne,No,No,No,7 Spade,Strategic Killer,Yes,10.0,No
+24.0,Male,Sfax,2,5.1,En ligne,No,Yes,Yes,Re di Denari,7 Dinari Addict,No,10.0,Yes
+0.0,Male,Ariana,11,5.0,Rue,No,Yes,Yes,7 Dinari,Strategic Killer,Yes,7.0,Yes
+61.0,Male,Gabès,4,3.6,En ligne,No,No,No,Re di Denari,,Yes,7.0,No
+18.0,Female,Bizerte,12,5.0,Rue,Yes,Yes,Yes,Re di Denari,Calm Player,Yes,6.0,No
+35.0,Male,Bizerte,6,0.6,Club,Yes,No,No,7 Bastoni,Strategic Killer,No,1.0,No
+,Female,Bizerte,16,3.3,Club,Yes,Yes,No,Settebello,Strategic Killer,No,2.0,No
+70.0,Male,Gafsa,11,2.0,Rue,No,Yes,Yes,Asso,7 Dinari Addict,No,5.0,No
+17.0,Female,Gafsa,16,1.7,En ligne,No,Yes,Yes,7 Bastoni,Strategic Killer,No,1.0,No
+150.0,Male,,14,2.0,Club,No,No,No,Re di Denari,Café Monster,Yes,3.0,No
+24.0,Male,Nabeul,9,4.1,Maison,No,Yes,Yes,Re di Denari,Calm Player,Yes,6.0,No
+62.0,Female,Monastir,4,3.6,Rue,Yes,No,No,Re di Denari,Calm Player,Yes,6.0,No
+29.0,Male,,14,1.9,Rue,Yes,Yes,Yes,1 Coppe,Strategic Killer,No,4.0,No
+54.0,Male,Tunis,8,1.9,En ligne,No,No,No,7 Spade,Calm Player,No,4.0,No
+31.0,Male,Monastir,6,5.5,Club,No,No,Yes,1 Coppe,Calm Player,Yes,8.0,No
+32.0,Male,Bizerte,14,3.8,Rue,No,Yes,Yes,7 Spade,Calm Player,Yes,3.0,No
+49.0,Female,Gafsa,14,4.9,Club,No,Yes,Yes,1 Coppe,Café Monster,Yes,6.0,No
+17.0,Female,Sfax,15,1.6,Maison,Yes,Yes,Yes,1 Coppe,Café Monster,Yes,6.0,No
+23.0,Female,Monastir,7,5.7,Club,No,No,No,Re di Denari,Café Monster,Yes,4.0,No
+32.0,Female,Gafsa,15,5.5,Club,No,Yes,Yes,7 Dinari,Strategic Killer,No,7.0,Yes
+31.0,Male,Bizerte,20,5.7,Rue,No,Yes,No,7 Bastoni,Strategic Killer,Yes,0.0,No
+24.0,Male,Bizerte,17,2.9,Club,Yes,Yes,Yes,Re di Denari,7 Dinari Addict,No,6.0,No
+36.0,Male,Sousse,18,5.2,En ligne,Yes,Yes,Yes,Re di Denari,7 Dinari Addict,No,15.0,Yes
+62.0,Female,Sfax,12,1.0,Club,Yes,Yes,Yes,7 Spade,7 Dinari Addict,No,10.0,No
+59.0,Male,Bizerte,1,2.1,Café,No,No,Yes,7 Spade,7 Dinari Addict,Yes,1.0,Yes
+18.0,Male,Bizerte,19,1.2,Café,No,Yes,Yes,7 Bastoni,Strategic Killer,Yes,7.0,No
+34.0,Female,Sfax,10,3.2,En ligne,No,No,No,1 Coppe,Calm Player,No,9.0,No
+55.0,Female,Kairouan,21,2.8,Café,No,Yes,Yes,Settebello,Café Monster,No,9.0,Yes
+69.0,Female,Ariana,14,2.1,Café,No,Yes,Yes,7 Bastoni,Strategic Killer,No,2.0,No
+58.0,Male,Sousse,6,5.1,Café,Yes,No,No,1 Coppe,Strategic Killer,Yes,8.0,No
+59.0,Male,Kairouan,18,0.6,En ligne,Yes,No,No,Re di Denari,Strategic Killer,No,10.0,No
+21.0,Female,Sousse,1,1.5,Café,No,Yes,Yes,Settebello,Strategic Killer,No,3.0,No
+17.0,Male,Sousse,5,4.6,En ligne,No,No,Yes,7 Spade,Strategic Killer,Yes,-1.0,No
+47.0,Male,Tunis,16,2.7,Rue,No,Yes,Yes,7 Spade,Strategic Killer,Yes,1.0,Yes
+57.0,Male,Gabès,14,0.6,Club,No,No,No,Settebello,Café Monster,No,6.0,No
+66.0,Male,Sousse,20,1.6,Café,No,Yes,No,7 Bastoni,Strategic Killer,Yes,-1.0,No
+48.0,Male,Sfax,11,2.9,Rue,Yes,Yes,Yes,1 Coppe,7 Dinari Addict,Yes,9.0,No
+67.0,Male,Sfax,4,4.8,Rue,Yes,No,Yes,7 Bastoni,Calm Player,Yes,4.0,No
+37.0,Female,Sfax,7,2.9,En ligne,Yes,Yes,Yes,Re di Denari,7 Dinari Addict,No,9.0,No
+42.0,Female,Sousse,14,2.8,En ligne,No,Yes,Yes,Asso,7 Dinari Addict,Yes,,No
+43.0,Male,Kairouan,2,4.1,Maison,No,Yes,Yes,Asso,7 Dinari Addict,Yes,9.0,No
+41.0,Male,Monastir,18,3.9,Rue,No,Yes,No,7 Spade,Café Monster,Yes,2.0,Yes
+48.0,Male,Ariana,11,4.7,Maison,Yes,No,No,Settebello,7 Dinari Addict,Yes,9.0,Yes
+44.0,Male,Gafsa,1,3.0,Maison,No,No,No,1 Coppe,7 Dinari Addict,No,10.0,No
+22.0,Female,Kairouan,14,1.0,Café,No,Yes,Yes,Re di Denari,Calm Player,No,9.0,No
+47.0,Male,Sousse,5,3.3,En ligne,No,No,No,Asso,Calm Player,No,4.0,No
+23.0,Male,Gafsa,10,0.7,Maison,Yes,No,No,1 Coppe,7 Dinari Addict,No,,Yes
+68.0,Male,Tunis,4,3.5,Café,Yes,No,No,7 Bastoni,7 Dinari Addict,No,8.0,No
+44.0,Male,Sousse,11,1.0,Rue,No,Yes,No,1 Coppe,Calm Player,No,8.0,No
+23.0,Male,Monastir,20,3.5,Café,No,Yes,Yes,7 Bastoni,Calm Player,Yes,9.0,No
+50.0,Male,Kairouan,19,0.7,Café,No,Yes,Yes,7 Spade,7 Dinari Addict,No,5.0,Yes
+42.0,Female,Tunis,20,5.8,Maison,Yes,Yes,Yes,1 Coppe,Café Monster,Yes,6.0,No
+64.0,Male,Sfax,9,0.8,En ligne,No,No,Yes,Re di Denari,Calm Player,No,4.0,Yes
+999.0,Male,Sfax,21,3.3,Maison,No,Yes,No,7 Bastoni,Strategic Killer,No,8.0,Yes
+33.0,Male,Kairouan,12,5.1,Maison,No,Yes,No,Asso,Calm Player,Yes,7.0,Yes
+-5.0,Male,Nabeul,15,2.0,Club,No,No,No,7 Dinari,Café Monster,No,1.0,Yes
+66.0,,Ariana,1,5.4,En ligne,No,Yes,No,7 Spade,7 Dinari Addict,Yes,1.0,Yes
+38.0,Female,Sfax,20,3.9,Maison,Yes,Yes,Yes,7 Dinari,7 Dinari Addict,Yes,10.0,Yes
+58.0,Female,Sfax,19,1.2,Café,Yes,No,No,7 Bastoni,7 Dinari Addict,Yes,99.0,No
+43.0,Male,Nabeul,4,4.2,En ligne,No,No,Yes,Asso,Café Monster,No,9.0,No
+60.0,Male,Sfax,8,1.6,Club,No,Yes,Yes,7 Dinari,Calm Player,No,7.0,Yes
+19.0,Male,Ariana,8,5.7,Rue,No,No,Yes,Asso,Strategic Killer,Yes,2.0,Yes
+19.0,Male,Gafsa,21,2.9,Café,No,Yes,No,Re di Denari,Calm Player,No,7.0,No
+22.0,Male,Tunis,15,3.3,Rue,Yes,Yes,Yes,7 Dinari,Café Monster,No,3.0,Yes
+,Male,Ariana,21,4.6,Club,No,Yes,Yes,Settebello,Strategic Killer,Yes,6.0,No
+70.0,Male,Kairouan,12,1.6,Maison,No,Yes,Yes,1 Coppe,Café Monster,No,8.0,No
+45.0,Male,,8,5.6,Maison,No,Yes,Yes,Settebello,Café Monster,Yes,6.0,No
+34.0,Male,Monastir,21,3.7,Club,Yes,Yes,No,Settebello,Café Monster,Yes,3.0,No
+24.0,Male,Sfax,11,5.6,Club,No,No,No,7 Bastoni,Strategic Killer,Yes,2.0,Yes
+56.0,Female,Tunis,20,3.7,Rue,No,Yes,Yes,Asso,7 Dinari Addict,Yes,9.0,No
+57.0,Male,Gabès,17,3.1,Club,No,Yes,Yes,Asso,Strategic Killer,No,5.0,No
+29.0,Male,Kairouan,13,3.6,Club,No,Yes,Yes,1 Coppe,Strategic Killer,Yes,4.0,Yes
+-5.0,Male,Sousse,15,1.8,Café,No,Yes,Yes,7 Spade,7 Dinari Addict,Yes,2.0,Yes
+70.0,Male,Monastir,20,6.0,Rue,No,No,No,7 Spade,7 Dinari Addict,Yes,0.0,No
+30.0,,Gabès,11,4.9,Club,Yes,Yes,Yes,Re di Denari,Café Monster,Yes,9.0,Yes
+37.0,Female,Kairouan,14,4.3,En ligne,No,Yes,Yes,7 Bastoni,Calm Player,Yes,3.0,No
+,Male,Monastir,16,1.1,Rue,No,Yes,No,7 Dinari,Café Monster,Yes,10.0,Yes
+19.0,Male,Ariana,1,1.4,En ligne,No,Yes,Yes,Settebello,Strategic Killer,No,2.0,No
+54.0,Male,Gafsa,7,3.3,En ligne,No,Yes,No,Re di Denari,Calm Player,No,10.0,No
+45.0,Male,Nabeul,13,3.9,Maison,No,No,No,Re di Denari,Strategic Killer,Yes,3.0,Yes
+,Female,Gabès,14,6.0,Rue,Yes,Yes,Yes,7 Bastoni,7 Dinari Addict,Yes,99.0,No
+16.0,Male,Sfax,5,2.3,En ligne,No,No,Yes,7 Dinari,Café Monster,No,-1.0,No
+58.0,Male,Nabeul,5,2.9,Maison,Yes,No,Yes,Asso,Café Monster,No,,Yes
+-5.0,Female,Sfax,1,2.8,Café,No,Yes,Yes,7 Dinari,Café Monster,Yes,3.0,Yes
+43.0,,Monastir,7,1.1,Club,Yes,Yes,Yes,1 Coppe,Calm Player,No,4.0,No
+65.0,Male,Sfax,18,4.9,Rue,Yes,Yes,Yes,Asso,,Yes,3.0,No
+53.0,Male,Kairouan,17,4.0,Maison,No,Yes,Yes,Settebello,Calm Player,Yes,2.0,No
+40.0,Female,Tunis,8,5.6,Rue,No,No,No,Settebello,7 Dinari Addict,Yes,15.0,No
+31.0,Female,Gafsa,13,3.4,Maison,No,Yes,No,7 Dinari,Café Monster,Yes,3.0,Yes
+45.0,Male,Sousse,7,1.8,Maison,No,Yes,No,Asso,Café Monster,No,8.0,Yes
+25.0,Male,Tunis,13,2.9,Café,No,Yes,No,1 Coppe,Strategic Killer,No,5.0,No
+16.0,Male,Ariana,12,3.2,En ligne,No,Yes,No,1 Coppe,Calm Player,No,1.0,Yes
+48.0,Male,Bizerte,2,4.1,En ligne,No,Yes,Yes,7 Spade,7 Dinari Addict,Yes,1.0,No
+16.0,Male,Sfax,21,4.4,En ligne,No,Yes,Yes,7 Dinari,Café Monster,Yes,3.0,Yes
+62.0,Male,Sfax,21,3.6,Club,Yes,Yes,Yes,Re di Denari,7 Dinari Addict,Yes,8.0,Yes
+27.0,Female,Monastir,16,1.5,Café,No,Yes,No,7 Dinari,Café Monster,Yes,5.0,Yes
+,Male,Sfax,11,0.7,Maison,No,Yes,Yes,7 Dinari,Calm Player,No,1.0,Yes
+33.0,,Gabès,11,3.8,Club,No,Yes,No,7 Spade,Café Monster,Yes,7.0,No
+69.0,Female,,20,1.2,Rue,No,Yes,Yes,Settebello,7 Dinari Addict,No,,No
+36.0,Male,Monastir,20,3.2,Rue,Yes,Yes,Yes,Re di Denari,,No,7.0,No
+47.0,Male,Nabeul,18,5.9,En ligne,Yes,Yes,Yes,Re di Denari,Café Monster,Yes,2.0,Yes
+32.0,Male,Sfax,5,5.6,En ligne,Yes,No,No,7 Spade,Café Monster,Yes,10.0,Yes
+70.0,Male,Monastir,8,1.9,Club,Yes,Yes,No,Asso,Calm Player,No,,No
+43.0,Male,Bizerte,5,3.4,Rue,No,Yes,Yes,7 Bastoni,Strategic Killer,No,3.0,No
+150.0,Male,Gafsa,11,2.2,Café,No,Yes,Yes,Re di Denari,Café Monster,No,5.0,No
+65.0,Female,Gabès,13,2.1,Maison,Yes,Yes,No,1 Coppe,Strategic Killer,No,2.0,No
+67.0,Male,Nabeul,15,4.1,Rue,Yes,Yes,Yes,Settebello,Café Monster,No,4.0,Yes
+0.0,Female,Tunis,4,2.5,En ligne,Yes,Yes,No,7 Bastoni,Strategic Killer,Yes,7.0,No
+66.0,Male,Gabès,21,2.6,En ligne,No,Yes,No,Asso,Café Monster,Yes,10.0,No
+52.0,Female,Sfax,11,0.8,Rue,Yes,Yes,Yes,Re di Denari,,Yes,9.0,Yes
+44.0,,Sfax,2,1.2,Maison,No,Yes,No,7 Spade,Calm Player,Yes,2.0,No
+49.0,Male,Ariana,15,1.3,En ligne,No,Yes,Yes,1 Coppe,Café Monster,No,2.0,Yes
+38.0,Male,Sousse,20,2.8,Rue,No,No,No,Re di Denari,Strategic Killer,Yes,5.0,No
+61.0,Male,Gafsa,21,5.0,Rue,Yes,Yes,No,Re di Denari,Calm Player,Yes,4.0,Yes
+65.0,Male,Sousse,8,2.0,Café,No,Yes,Yes,7 Spade,Calm Player,Yes,9.0,No
+0.0,Male,Sousse,11,5.7,En ligne,Yes,Yes,Yes,7 Spade,Strategic Killer,Yes,3.0,No
+39.0,Female,Gafsa,14,4.4,Maison,No,Yes,Yes,7 Bastoni,7 Dinari Addict,No,9.0,No
+62.0,Female,Sfax,6,3.7,Café,No,No,No,7 Spade,Calm Player,Yes,7.0,No
+69.0,Male,Kairouan,18,4.6,Maison,No,Yes,Yes,7 Bastoni,Calm Player,Yes,3.0,No
+23.0,Male,,18,5.2,Café,No,No,No,Settebello,Calm Player,Yes,10.0,No
+55.0,Male,Tunis,12,0.5,En ligne,No,Yes,No,Re di Denari,7 Dinari Addict,Yes,2.0,No
+,Male,Monastir,16,2.7,Club,No,Yes,No,7 Dinari,Strategic Killer,No,8.0,No
+42.0,Male,Tunis,6,4.2,En ligne,No,No,Yes,Re di Denari,Strategic Killer,Yes,3.0,No
+22.0,Male,Sousse,5,2.4,Café,No,Yes,No,Re di Denari,Calm Player,No,8.0,No
+23.0,,Monastir,14,1.6,Café,No,Yes,Yes,Settebello,Café Monster,Yes,2.0,No
+40.0,Male,Ariana,10,4.4,Maison,Yes,No,No,Re di Denari,Calm Player,Yes,1.0,No
+16.0,Male,Bizerte,7,2.1,Club,No,Yes,Yes,1 Coppe,Strategic Killer,No,6.0,No
+150.0,Male,Monastir,21,2.0,Rue,No,Yes,Yes,7 Dinari,Café Monster,Yes,8.0,Yes
+42.0,Male,Ariana,12,5.4,En ligne,No,Yes,Yes,7 Dinari,Strategic Killer,Yes,9.0,Yes
+28.0,Male,Gabès,18,5.3,Café,Yes,Yes,Yes,7 Bastoni,Strategic Killer,Yes,5.0,No
+61.0,Male,Nabeul,8,2.1,Club,No,Yes,Yes,7 Bastoni,Café Monster,No,1.0,No
+29.0,,Tunis,21,2.4,Rue,No,Yes,Yes,7 Bastoni,7 Dinari Addict,No,3.0,No
+33.0,Female,Nabeul,1,3.5,Rue,Yes,No,No,Asso,7 Dinari Addict,No,10.0,No
+0.0,Male,Bizerte,5,5.5,Café,No,Yes,Yes,7 Spade,Café Monster,No,3.0,No
+45.0,,Sfax,17,1.3,Café,No,No,Yes,7 Dinari,Calm Player,No,1.0,Yes
+68.0,Male,Sfax,7,1.3,Rue,No,Yes,No,Settebello,Café Monster,Yes,9.0,No
+25.0,Male,Monastir,1,1.7,En ligne,Yes,No,No,Settebello,Strategic Killer,No,2.0,No
+21.0,Male,Gafsa,5,1.5,Rue,No,No,No,Asso,Strategic Killer,Yes,5.0,No
+20.0,Male,Sousse,21,1.3,Maison,No,Yes,Yes,Re di Denari,Calm Player,Yes,10.0,No
+43.0,Male,Kairouan,20,4.9,Club,Yes,Yes,Yes,Settebello,Strategic Killer,Yes,8.0,No
+63.0,Female,Sfax,8,2.5,Maison,Yes,No,No,Settebello,Calm Player,Yes,6.0,No
+-5.0,Female,,8,0.8,Maison,Yes,No,No,Re di Denari,Calm Player,No,7.0,No
+21.0,Female,,1,3.6,En ligne,Yes,Yes,Yes,Settebello,7 Dinari Addict,Yes,6.0,No
+48.0,Female,Tunis,13,5.1,En ligne,No,Yes,No,Asso,Café Monster,Yes,3.0,No
+27.0,Male,Gabès,16,2.2,En ligne,No,No,No,Settebello,7 Dinari Addict,Yes,2.0,Yes
+16.0,Male,Monastir,18,1.6,Café,Yes,No,Yes,7 Bastoni,Strategic Killer,Yes,1.0,No
+0.0,Male,Sousse,4,2.3,Rue,Yes,No,No,7 Dinari,Strategic Killer,No,10.0,Yes
+67.0,Female,Sousse,17,3.3,Rue,No,Yes,Yes,Re di Denari,Café Monster,No,99.0,No
+150.0,Male,Sfax,1,1.3,Club,No,Yes,Yes,Re di Denari,7 Dinari Addict,Yes,5.0,No
+64.0,Male,Sousse,4,5.8,En ligne,Yes,No,No,Re di Denari,Strategic Killer,Yes,3.0,No
+59.0,Male,Gafsa,21,0.8,Maison,No,Yes,Yes,1 Coppe,Strategic Killer,Yes,10.0,No
+68.0,Male,,3,1.5,Café,No,No,No,Re di Denari,7 Dinari Addict,Yes,6.0,No
+46.0,Female,Monastir,11,3.6,Rue,No,No,No,Re di Denari,Café Monster,Yes,7.0,No
+42.0,Female,Nabeul,6,5.1,Café,No,No,No,Settebello,Café Monster,Yes,7.0,No
+16.0,Female,,19,3.9,Club,No,Yes,Yes,Asso,7 Dinari Addict,No,3.0,No
+69.0,Female,Gabès,21,5.8,Café,Yes,Yes,Yes,7 Bastoni,Café Monster,Yes,4.0,No
+35.0,Male,Gabès,21,6.0,En ligne,No,Yes,Yes,Re di Denari,7 Dinari Addict,Yes,8.0,No
+56.0,Male,Gafsa,4,6.0,Café,Yes,No,Yes,7 Bastoni,Strategic Killer,No,10.0,Yes
+51.0,Male,Sfax,7,5.2,Café,No,No,No,7 Spade,,No,4.0,No
+42.0,Male,Tunis,1,1.3,Club,No,No,No,1 Coppe,Café Monster,No,7.0,No
+56.0,,,13,5.5,Rue,Yes,Yes,No,7 Bastoni,Calm Player,Yes,7.0,No
+25.0,Male,Gafsa,18,5.6,Café,No,Yes,Yes,Settebello,Strategic Killer,Yes,6.0,No
+65.0,Male,Tunis,9,1.0,Maison,No,Yes,Yes,7 Bastoni,Calm Player,Yes,8.0,Yes
+,Male,,1,2.8,En ligne,No,Yes,No,Re di Denari,7 Dinari Addict,No,8.0,No
+38.0,Male,Gafsa,20,3.5,Maison,No,Yes,Yes,Settebello,Calm Player,No,,No
+24.0,Male,Nabeul,16,1.6,Café,No,Yes,Yes,Re di Denari,Strategic Killer,No,9.0,No
+66.0,Male,Sousse,7,5.7,En ligne,No,No,No,7 Bastoni,7 Dinari Addict,Yes,10.0,Yes
+18.0,,Gafsa,14,2.1,Rue,No,Yes,No,Re di Denari,Café Monster,No,4.0,Yes
+29.0,Male,Gafsa,11,5.4,Rue,Yes,Yes,Yes,7 Bastoni,Café Monster,No,10.0,Yes
+47.0,Male,Tunis,9,2.8,Café,No,Yes,Yes,7 Bastoni,Strategic Killer,Yes,10.0,Yes
+41.0,Male,Ariana,17,0.7,Café,Yes,Yes,Yes,Re di Denari,7 Dinari Addict,No,6.0,No
+70.0,Male,Bizerte,20,1.1,Maison,Yes,Yes,No,7 Spade,Strategic Killer,Yes,3.0,Yes
+32.0,Male,Sfax,2,5.7,Café,No,No,No,1 Coppe,Café Monster,Yes,10.0,No
+58.0,Male,Ariana,17,1.8,En ligne,No,Yes,No,Settebello,Calm Player,No,5.0,Yes
+47.0,Male,Monastir,1,4.2,En ligne,No,Yes,Yes,1 Coppe,Café Monster,Yes,9.0,No
+39.0,Male,Gabès,20,3.3,En ligne,Yes,No,No,Asso,7 Dinari Addict,No,,No
+,Male,Bizerte,9,1.2,Rue,Yes,No,No,Settebello,Café Monster,No,9.0,No
